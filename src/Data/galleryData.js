@@ -397,7 +397,7 @@ const galleryData = [
   // },
   // {
   //   file: "parakeet-streatham-sky.JPG",
-  //   category: "",
+  //   category: "Animals",
   //   location: "",
   //   coordinates: {},
   //   date: "",
@@ -405,7 +405,7 @@ const galleryData = [
   // },
   // {
   //   file: "regents-canal-graffiti-reflection.JPG",
-  //   category: "",
+  //   category: "Objects",
   //   location: "",
   //   coordinates: {},
   //   date: "",
