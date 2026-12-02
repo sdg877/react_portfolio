@@ -413,7 +413,7 @@ const galleryData = [
   // },
   // {
   //   file: "swan-tooting.JPG",
-  //   category: "",
+  //   category: "Animals",
   //   location: "",
   //   coordinates: {},
   //   date: "",
