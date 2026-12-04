@@ -421,7 +421,7 @@ const galleryData = [
   // },
   // {
   //   file: "lawrence-malta.JPG",
-  //   category: "",
+  //   category: "Travel",
   //   location: "",
   //   coordinates: {},
   //   date: "",
