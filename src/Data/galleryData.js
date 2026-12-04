@@ -429,7 +429,7 @@ const galleryData = [
   // },
   // {
   //   file: "mirror-hammersmith.JPG",
-  //   category: "",
+  //   category: "Objects",
   //   location: "",
   //   coordinates: {},
   //   date: "",
