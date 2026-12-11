@@ -8,7 +8,7 @@ const Experience = () => {
       <div className="edu-exp-content">
         
         <div className="exp-item">
-          <strong>Freelance Software Engineer | Feb 2024 – Present</strong>
+          <strong>Freelance Software Engineer | Mar 2024 – Present</strong>
           <p>
             Full-stack development and technical consultancy focusing on Python
             and the MERN stack.
