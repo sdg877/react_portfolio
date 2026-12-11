@@ -17,7 +17,7 @@ const AboutText = () => {
 
       <article className="about-text-area">
         <p>
-          I’m a Software Engineer who has been coding for almost three years. I
+          I’m a Software Engineer who has been coding for three years. I
           love building fast, data-driven apps using Python and the MERN stack.
           I write clean, efficient code that makes life easier for the end user.
           I'm an all-rounder who enjoys the complexities of building a solid
