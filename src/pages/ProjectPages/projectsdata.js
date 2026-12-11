@@ -21,7 +21,9 @@ const projects = [
     description: [
       "I'm building a digital planner designed specifically for ADHD brains. After trying countless productivity apps that felt too rigid and overwhelming, I decided to build a tool that actually works for me.",
       "The project focuses on low-friction task management, dynamic energy tracking, and dopamine-friendly progress indicators rather than forcing strict scheduling.",
-      "It's a full-stack MERN application featuring Google Calendar integration, currently in active development as I refine the core features.",
+      "Key features include a custom React heatmap grid for long-term consistency tracking and an animated Energy Battery component that lets users adjust and log their energy levels. The backend links energy states to task history, with RESTful endpoints that calculate real-time energy expenditure and aggregate historical data. Every API route is protected by authentication, so user data stays private.",
+      "I'm running an active focus group to gather qualitative user data and iterate on accessible, high-contrast, neurodivergent-friendly UI components. Feedback from the focus group has expanded the scope of the project significantly, so I'm iterating on the core architecture before the MVP release.",
+      "It's a full-stack MERN application featuring Google Calendar integration, with unit and integration tests (Jest, Vitest, Supertest), currently in active development.",
     ],
     siteUrl: "",
     githubFrontendUrl: "https://github.com/sdg877/tfmc-fe",
