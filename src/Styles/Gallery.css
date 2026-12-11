@@ -188,21 +188,28 @@
   width: 100%;
 }
 
+/* Fixed-height box so landscape and portrait photos take up the same space */
 .image-frame {
   width: 100%;
   max-width: 75%;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background-color: transparent;
 }
 
+/* Photo fits inside the box; rounded corners and shadow sit on the photo itself */
 .slideshow-image {
-  width: 100%;
-  height: auto;
   display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
-  max-height: 520px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
 }
 
 .nav-btn {
@@ -267,10 +274,6 @@
 .thumbnail.active {
   opacity: 1;
   border-color: #d87093;
-}
-
-.slideshow-image {
-  cursor: pointer;
 }
 
 .gallery-note {
@@ -407,10 +410,7 @@ body.dark .thumbnail.active {
 
   .image-frame {
     max-width: 90% !important;
-  }
-
-  .slideshow-image {
-    max-height: 420px;
+    height: 420px;
   }
 }
 
@@ -457,10 +457,7 @@ body.dark .thumbnail.active {
 
   .image-frame {
     max-width: 100% !important;
-  }
-
-  .slideshow-image {
-    max-height: 280px;
+    height: 280px;
   }
 
   .nav-btn {
