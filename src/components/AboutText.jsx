@@ -46,12 +46,11 @@ const AboutText = () => {
         <p>
           I'm a born and bred Londoner, having grown up in Ladbroke Grove, West
           London and making the traitorous move to South of the River in 2017. I
-          now live with my boyfriend and our two cats, Kitty and Osborne in
+         live with my boyfriend and our two cats, Kitty and Osborne in
           Merton.
         </p>
         <p>
-          When I’m not coding, I’m usually hiking, trying out a new recipe, or
-          looking into current affairs. I spend a lot of time with my
+In true ADHD fashion, I have a plethora of hobbies. Some of these include embroidery, pottery, collages, cooking, playing computer games and hiking. I spend a lot of time with my
           92-year-old Grandad; we go out for lunch, discuss politics, and
           generally enjoy each other's company. I love{" "}
           <Link to="/gallery" className="custom-link">
