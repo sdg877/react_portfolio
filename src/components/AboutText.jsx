@@ -46,7 +46,7 @@ const AboutText = () => {
         <p>
           I'm a born and bred Londoner, having grown up in Ladbroke Grove, West
           London and making the traitorous move to South of the River in 2017. I
-         live with my boyfriend and our two cats, Kitty and Osborne in
+         live with my partner of nearly 10 years, Lawrence, and our two cats, Kitty and Osborne in
           Merton.
         </p>
         <p>
