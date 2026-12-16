@@ -8,7 +8,7 @@ const Footer = () => {
     <footer>
       <div className="footer">
         <p className="footer-text">
-          © {currentYear} Sylvia Drake-Gill
+          © {currentYear} Sylvia Drake
           <br />
           <a
             href="https://github.com/sdg877/react_portfolio"
