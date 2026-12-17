@@ -57,7 +57,7 @@ In true ADHD fashion, I have a plethora of hobbies. Some of these include embroi
             photography
           </Link>{" "}
           and trying to make art out of everyday objects. I also have a massive
-          curiosity for the paranormal. I love a good ghost story almost as much
+          curiosity for the paranormal. I love ghost stories almost as much
           as a clean codebase. There's something about the unknown that excites
           me. I've also visited over 30 countries, including stints living in
           Berlin and Sydney; some of my favourite countries I have visited are
