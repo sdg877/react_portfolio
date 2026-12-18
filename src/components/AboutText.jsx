@@ -61,7 +61,7 @@ In true ADHD fashion, I have a plethora of hobbies. Some of these include embroi
           as a clean codebase. There's something about the unknown that excites
           me. I've also visited over 30 countries, including stints living in
           Berlin and Sydney; some of my favourite countries I have visited are
-          Canada, Cuba, Turkey, Morocco, Fiji, and the Faroe Islands.
+          Canada, Cuba, Turkey, Morocco, Fiji, and the Faroe Islands. Next on my list are South Korea, Japan, Mexico and Cambodia.
         </p>
       </article>
     </div>
