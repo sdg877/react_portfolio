@@ -1,0 +1,148 @@
+/* Page layout, title, card and buttons come from your gallery styles */
+
+.cat-card {
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.cat-text {
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 650px;
+  margin-bottom: 20px;
+}
+
+.price-card {
+  border: 2px solid #d87093;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #d87093;
+  margin: 0;
+}
+
+.cat-btn {
+  text-decoration: none;
+  margin: 10px 0 20px;
+}
+
+.area-map {
+  width: 100%;
+  max-width: 650px;
+  height: 360px;
+  border-radius: 12px;
+  isolation: isolate;
+}
+
+body.dark .cat-card {
+  color: #ffffff;
+}
+
+body.dark .price-card {
+  border-color: #ffb6c1;
+  color: #ffffff;
+}
+
+body.dark .price {
+  color: #ffb6c1;
+}
+
+/* Page layout, title, card and buttons come from your gallery styles */
+
+.cat-card {
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.cat-text {
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 650px;
+  margin-bottom: 20px;
+}
+
+.price-card {
+  border: 2px solid #d87093;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #d87093;
+  margin: 0;
+}
+
+.cat-btn {
+  text-decoration: none;
+  margin: 10px 0 20px;
+}
+
+.area-map {
+  width: 100%;
+  max-width: 650px;
+  height: 360px;
+  border-radius: 12px;
+  isolation: isolate;
+}
+
+body.dark .cat-card {
+  color: #ffffff;
+}
+
+body.dark .price-card {
+  border-color: #ffb6c1;
+  color: #ffffff;
+}
+
+body.dark .price {
+  color: #ffb6c1;
+}
+
+.cat-back {
+  color: #d87093;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Let fields grow so labels never overlap on small screens */
+.contact-unique-form .contact-unique-field {
+  height: auto;
+}
+
+body.dark .cat-back,
+body.dark .contact-unique-form [role="alert"] {
+  color: #ffc0cb;
+}
+
+body.dark .contact-unique-desc,
+body.dark .contact-success-overlay {
+  color: #ffffff;
+}
+
+body.dark .contact-unique-input[type="date"] {
+  color-scheme: dark;
+}
