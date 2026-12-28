@@ -13,6 +13,8 @@ import Layout from "./components/Layout.jsx";
 import ProjectComponent from "./pages/ProjectPages/ProjectComponent";
 import ErrorBoundary from "./components/ErrorBoundary.jsx";
 import DownPage from "./components/DownPage.jsx";
+import CatSitting from "./pages/CatSitting.jsx";
+import CatEnquiry from "./pages/CatEnquiry";
 
 function App() {
   return (
@@ -32,6 +34,8 @@ function App() {
               <Route path="/projects/:id" element={<ProjectComponent />} />
               <Route path="/services" element={<Services />} />
               <Route path="/down" element={<DownPage />} />
+              <Route path="/catsitting" element={<CatSitting />} />
+              <Route path="/cats/enquire" element={<CatEnquiry />} />
             </Routes>
           </Layout>
         </div>
