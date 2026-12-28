@@ -42,6 +42,10 @@ const NavBar = ({
     { path: "/skills", label: "Skills" },
   ];
 
+  if (["/catsitting", "/cats/enquire"].includes(currentPath)) {
+    return null;
+  }
+
   return (
     <nav className="navbar" ref={menuRef}>
       <div
@@ -67,7 +71,7 @@ const NavBar = ({
       </div>
 
       <div className="right-controls">
-        {showWeather && currentPath !== '/weather' && (
+        {showWeather && currentPath !== "/weather" && (
           <Link
             to="/weather"
             className="weather-info"
