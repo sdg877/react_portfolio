@@ -17,9 +17,9 @@ const AboutText = () => {
 
       <article className="about-text-area">
         <p>
-          I’m a Software Engineer who has been coding for three years. I
-          love building fast, data-driven apps using Python and the MERN stack.
-          I write clean, efficient code that makes life easier for the end user.
+          I’m a Software Engineer who has been coding for three years. I love
+          building fast, data-driven apps using Python and the MERN stack. I
+          write clean, efficient code that makes life easier for the end user.
           I'm an all-rounder who enjoys the complexities of building a solid
           backend as well as making the frontend user-friendly too.
         </p>
@@ -46,22 +46,25 @@ const AboutText = () => {
         <p>
           I'm a born and bred Londoner, having grown up in Ladbroke Grove, West
           London and making the traitorous move to South of the River in 2017. I
-         live with my partner of nearly 10 years, Lawrence, and our two cats, Kitty and Osborne in
-          Merton.
+          live with my partner of nearly 10 years, Lawrence, and our two cats,
+          Kitty and Osborne in Merton.
         </p>
         <p>
-In true ADHD fashion, I have a plethora of hobbies. Some of these include embroidery, pottery, collages, cooking, playing computer games and hiking. I spend a lot of time with my
-          92-year-old Grandad; we go out for lunch, discuss politics, and
-          generally enjoy each other's company. I love{" "}
+          In true ADHD fashion, I have a plethora of hobbies. Some of these
+          include embroidery, pottery, collages, cooking, playing computer games
+          and hiking. I spend a lot of time with my 92-year-old Grandad; we go
+          out for lunch, discuss politics, and generally enjoy each other's
+          company. I love{" "}
           <Link to="/gallery" className="custom-link">
             photography
           </Link>{" "}
           and trying to make art out of everyday objects. I also have a massive
-          curiosity for the paranormal. I love ghost stories almost as much
-          as a clean codebase. There's something about the unknown that excites
-          me. I've also visited over 30 countries, including stints living in
-          Berlin and Sydney; some of my favourite countries I have visited are
-          Canada, Cuba, Turkey, Morocco, Fiji, and the Faroe Islands. Next on my list are South Korea, Japan, Mexico and Cambodia.
+          curiosity for the paranormal. I love ghost stories almost as much as a
+          clean codebase. There's something about the unknown that excites me.
+          I've also visited over 30 countries, including stints living in Berlin
+          and Sydney; some of my favourite countries I have visited are Canada,
+          Cuba, Turkey, Morocco, Fiji, and the Faroe Islands. Next on my list
+          are South Korea, Japan, Mexico and Cambodia.
         </p>
       </article>
     </div>
