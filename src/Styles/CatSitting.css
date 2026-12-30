@@ -1,125 +1,124 @@
-/* Page layout, title, card and buttons come from your gallery styles */
-
 .cat-card {
   color: #1a1a1a;
   text-align: center;
 }
 
+.cat-name {
+  margin: 20px 0 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.cat-name + .title-gallery {
+  margin-top: 6px;
+}
+
 .cat-text {
   max-width: 650px;
+  margin: 0;
   line-height: 1.6;
+}
+
+.cat-heading {
+  margin: 40px 0 16px;
+  font-size: 1.3rem;
+}
+
+.cat-btn {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: 24px;
+  padding: 0 32px;
+  border-radius: 999px;
+  background: #d87093;
+  color: #1a1a1a;
+  font-weight: 800;
+  text-decoration: none;
 }
 
 .price-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 16px;
   width: 100%;
   max-width: 650px;
-  margin-bottom: 20px;
 }
 
 .price-card {
   border: 2px solid #d87093;
   border-radius: 16px;
-  padding: 20px;
-  text-align: center;
-  color: #1a1a1a;
+  padding: 18px;
 }
 
-.price {
+.price-card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.price-card p {
+  margin: 4px 0;
+}
+
+.price-card .price {
   font-size: 2.5rem;
   font-weight: 800;
   color: #d87093;
+}
+
+.cat-note {
+  margin: 14px 0 0;
+  font-size: 0.9rem;
+}
+
+.cover-grid,
+.area-list {
+  list-style: none;
   margin: 0;
+  padding: 0;
 }
 
-.cat-btn {
-  text-decoration: none;
-  margin: 10px 0 20px;
-}
-
-.area-map {
-  width: 100%;
-  max-width: 650px;
-  height: 360px;
-  border-radius: 12px;
-  isolation: isolate;
-}
-
-body.dark .cat-card {
-  color: #ffffff;
-}
-
-body.dark .price-card {
-  border-color: #ffb6c1;
-  color: #ffffff;
-}
-
-body.dark .price {
-  color: #ffb6c1;
-}
-
-/* Page layout, title, card and buttons come from your gallery styles */
-
-.cat-card {
-  color: #1a1a1a;
-  text-align: center;
-}
-
-.cat-text {
-  max-width: 650px;
-  line-height: 1.6;
-}
-
-.price-grid {
+.cover-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
   width: 100%;
   max-width: 650px;
-  margin-bottom: 20px;
 }
 
-.price-card {
-  border: 2px solid #d87093;
-  border-radius: 16px;
-  padding: 20px;
-  text-align: center;
-  color: #1a1a1a;
-}
-
-.price {
-  font-size: 2.5rem;
-  font-weight: 800;
-  color: #d87093;
-  margin: 0;
-}
-
-.cat-btn {
-  text-decoration: none;
-  margin: 10px 0 20px;
-}
-
-.area-map {
-  width: 100%;
-  max-width: 650px;
-  height: 360px;
+.cover-grid li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 8px;
   border-radius: 12px;
-  isolation: isolate;
+  background: rgba(216, 112, 147, 0.12);
 }
 
-body.dark .cat-card {
-  color: #ffffff;
+.cover-grid strong {
+  font-size: 1.5rem;
 }
 
-body.dark .price-card {
-  border-color: #ffb6c1;
-  color: #ffffff;
+.cover-grid span {
+  font-size: 0.85rem;
+  line-height: 1.4;
 }
 
-body.dark .price {
-  color: #ffb6c1;
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.area-list li {
+  padding: 6px 14px;
+  border: 1px solid #d87093;
+  border-radius: 999px;
 }
 
 .cat-back {
@@ -128,9 +127,32 @@ body.dark .price {
   text-decoration: none;
 }
 
-/* Let fields grow so labels never overlap on small screens */
+.cat-text + .cat-text {
+  margin-top: 12px;
+}
+
 .contact-unique-form .contact-unique-field {
   height: auto;
+}
+
+body.dark .cat-name,
+body.dark .cat-card,
+body.dark .contact-unique-desc,
+body.dark .contact-success-overlay {
+  color: #ffffff;
+}
+
+body.dark .price-card,
+body.dark .area-list li {
+  border-color: #ffb6c1;
+}
+
+body.dark .price-card .price {
+  color: #ffb6c1;
+}
+
+body.dark .cat-btn {
+  background: #ffb6c1;
 }
 
 body.dark .cat-back,
@@ -138,11 +160,44 @@ body.dark .contact-unique-form [role="alert"] {
   color: #ffc0cb;
 }
 
-body.dark .contact-unique-desc,
-body.dark .contact-success-overlay {
-  color: #ffffff;
-}
-
 body.dark .contact-unique-input[type="date"] {
   color-scheme: dark;
+}
+
+/* Phones */
+@media screen and (max-width: 799px) {
+  .cat-name {
+    font-size: 1.4rem;
+  }
+
+  .cat-card .cat-text {
+    font-size: 0.95rem;
+  }
+
+  .price-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cover-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .cat-card .cat-btn {
+    width: 100%;
+  }
+
+  .contact-unique-form .contact-unique-label {
+    margin: 12px 0 6px;
+  }
+
+  .contact-unique-form .contact-unique-input {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .contact-unique-form .contact-unique-button {
+    width: 100%;
+    margin: 10px 0;
+  }
 }
